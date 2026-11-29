@@ -2,7 +2,9 @@
 
   <br/><br/>
 
-  <img src="https://i.pinimg.com/originals/47/f7/1d/47f71d7e352da00032e4be75df84b5c5.gif" width="120" alt="drifting" />
+  <a href="https://abxn4r.lol" target="_blank">
+    <img src="https://i.pinimg.com/originals/47/f7/1d/47f71d7e352da00032e4be75df84b5c5.gif" width="120" alt="drifting" />
+  </a>
 
   <br/><br/>
 
@@ -19,6 +21,10 @@
   <br/><br/>
 
   <sub>"lolxd69"</sub>
+
+  <br/><br/>
+
+  <sub><a href="https://abxn4r.lol"><code>abxn4r.lol</code></a></sub>
 
   <br/><br/>
 
